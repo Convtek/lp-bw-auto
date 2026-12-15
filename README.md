@@ -3,6 +3,7 @@
 Aperçu de travail de la nouvelle page d'accueil de bw-auto.fr, partagé avec le client pendant la construction.
 Page en `noindex`, robots.txt bloquant, tracker coupé. Toutes les maquettes de l'outil sont codées avec des données fictives (aucun vendeur réel).
 Les boutons mènent aux vraies pages de l'appli : https://bw-auto.fr/inscription et https://bw-auto.fr/connexion.
+Le calendrier de la section contact (et la fenêtre des liens « Arthur ») est le vrai Calendly d'Arthur : une réservation faite sur l'aperçu crée un vrai rendez-vous.
 
 URL : https://convtek.github.io/lp-bw-auto/
 Version B de la section « Prêt en 3 étapes » (Arthur appelle après l'inscription) : https://convtek.github.io/lp-bw-auto/?etapes=b
