@@ -1,7 +1,7 @@
 # BWA : page d'accueil de création de compte (aperçu Convtek)
 
 Aperçu de travail de la nouvelle page d'accueil de bw-auto.fr, partagé avec le client pendant la construction.
-Page en `noindex`, robots.txt bloquant, tracker coupé. Toutes les maquettes de l'outil sont codées avec des données fictives (aucun vendeur réel).
+Page en `noindex`, robots.txt bloquant, tracker coupé. Les visuels de l'outil sont de vraies captures de l'appli BWA (compte de démonstration), numéros, villes, noms et photos des vendeurs remplacés ou floutés avant capture. Seule la page de suivi côté vendeur reste une maquette avec des données fictives.
 Les boutons mènent aux vraies pages de l'appli : https://bw-auto.fr/inscription et https://bw-auto.fr/connexion.
 Le calendrier de la section contact (et la fenêtre des liens « Arthur ») est le vrai Calendly d'Arthur : une réservation faite sur l'aperçu crée un vrai rendez-vous.
 
