@@ -2,7 +2,7 @@
 
 Aperçu de travail de la nouvelle page d'accueil de bw-auto.fr, partagé avec le client pendant la construction.
 Page en `noindex`, robots.txt bloquant, tracker coupé. Les visuels de l'outil sont de vraies captures de l'appli BWA (compte de démonstration), numéros, villes, noms et photos des vendeurs remplacés ou floutés avant capture. La section de suivi après mandat n'a plus de visuel (pas de page de suivi réelle à capturer sur le compte de démonstration).
-L'inscription se fait en rendez-vous avec Arthur : tous les boutons « Je crée mon compte » ouvrent son vrai Calendly, comme le calendrier de la section d'inscription. Une réservation faite sur l'aperçu crée un vrai rendez-vous.
+L'inscription se fait en rendez-vous avec Arthur : tous les boutons « Je demande une démo » ouvrent son vrai Calendly, comme le calendrier de la section d'inscription. Une réservation faite sur l'aperçu crée un vrai rendez-vous.
 « Se connecter » mène à la vraie page de l'appli : https://bw-auto.fr/connexion.
 
 URL : https://convtek.github.io/lp-bw-auto/
